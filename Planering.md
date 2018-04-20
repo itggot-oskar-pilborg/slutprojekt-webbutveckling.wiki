@@ -1,7 +1,7 @@
 Idébeskrivning: En informativ sida med flera del sidor om spel som har blivit recenserade av mig. 
 startsida, menysidan som man väljer spel att läsa om, sidan med recensionen.
 
-skiss: 
+skiss: https://github.com/itggot-oskar-pilborg/slutprojekt-webbutveckling/tree/master/misc 
 
 domscript: På ladda upp hos oss ska det finnas några dropdown menyer som använder javascript. 
 
