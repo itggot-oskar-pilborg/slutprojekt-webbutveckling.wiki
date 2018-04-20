@@ -9,9 +9,9 @@ Bildbearbete: Jag kommer att bearbeta alla bilder som ska visas på menysidan oc
                                                                   
 Tidplan:
 
-Vecka 16  planering klar
-Vecka 17 börja med huvudsida
-vecka 18 huvudsida klar
-Vecka 19 menysidan klar 
-Vecka 20 recensionsida klar
-Vecka 21 polera
+* Vecka 16  planering klar
+* Vecka 17 börja med huvudsida
+* Vecka 18 huvudsida klar
+* Vecka 19 menysidan klar 
+* Vecka 20 recensionsida klar
+* Vecka 21 polera
