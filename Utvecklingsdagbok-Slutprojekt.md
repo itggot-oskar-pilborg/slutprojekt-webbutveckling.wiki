@@ -1,3 +1,11 @@
+# 4/5-18
+## Vad har gått bra? 
+Placering av objekt på sidan. 
+## Vad har gått mindre bra?
+Jag lyckades inte göra klart sidan som jag hade behövt enligt planering. Därför att det tog mycket tid med just placeringen.
+## Vad ska jag göra nästa gång? 
+Bli klar med huvudsidan och börja på menysidan.
+
 # 27/4-18
 ## Vad har gått bra? 
 Photoshop gick förvånansvärt bra. Jag fick bra hjälp och förklaring av Vincent.
