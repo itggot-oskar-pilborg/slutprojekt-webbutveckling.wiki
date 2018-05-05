@@ -1,3 +1,11 @@
+# 5/5-18
+## Vad har gått bra? 
+Placering av objekt på sidan. 
+## Vad har gått mindre bra?
+Mitt gridsystem så jag var tvungen att ändra. 
+## Vad ska jag göra nästa gång? 
+Jag hade läst fel på min planering så istället för att vara klar med sidan idag så skulle jag bara börja på den. Nästa gång ska jag fortsätta med menysidan börja skapa grid och göra ett upplägg. 
+
 # 4/5-18
 ## Vad har gått bra? 
 Placering av objekt på sidan. 
