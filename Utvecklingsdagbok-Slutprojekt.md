@@ -1,6 +1,13 @@
+# 18/5-18
+## Vad har gått bra?
+Jag har lyckats fixa ett problem med ett av gridsystemen som förstörde mycket av utseendet. Dessutom har jag gjort recensionerna. 
+## Vad har gått mindre bra?
+Jag hade velat hinna mer för att jag måste få med javascript. 
+## Vad ska jag göra nästa gång?
+Om jag kommer ihåg rätt ska jag enligt min planering börja med desktopversionen nästa gång. 
+
 # Datum okänt
 Kommer inte ihåg vad jag gjorde senast och eftersom jag inte skrev utvecklingsdagbok så därför är senaste jobbtillfällets arbete gått och blivit okänt. 
-
 
 # 5/5-18
 ## Vad har gått bra? 
