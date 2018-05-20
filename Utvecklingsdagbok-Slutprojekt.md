@@ -1,3 +1,11 @@
+# 20/5-18
+## Vad har gått bra?
+Idag har jag bara försökt fixa till sidan lite utifrån planeringen men inget särskilt har gått bra. Visserligen har inget dåligt hänt heller.
+## Vad har gått mindre? 
+Se ovan.
+## Vad ska jag göra nästa gång?
+Det jag gjorde idag fast för menysidan. 
+
 # 18/5-18
 ## Vad har gått bra?
 Jag har lyckats fixa ett problem med ett av gridsystemen som förstörde mycket av utseendet. Dessutom har jag gjort recensionerna. 
