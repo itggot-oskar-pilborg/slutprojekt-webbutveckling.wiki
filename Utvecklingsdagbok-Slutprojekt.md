@@ -1,3 +1,11 @@
+# 24/5-18
+## Vad har gått?
+Idag har löst mina problem utom ett. Vilket skall lösas imorgon på lektionen. 
+## Vad har gått mindre bra? 
+Utseendet är helt åt helvete.
+## Vad ska jag göra nästa gång? 
+Lösa mitt sista problem och lämna in. 
+
 # 20/5-18
 ## Vad har gått bra?
 Idag har jag bara försökt fixa till sidan lite utifrån planeringen men inget särskilt har gått bra. Visserligen har inget dåligt hänt heller.
