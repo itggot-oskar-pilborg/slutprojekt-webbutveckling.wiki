@@ -1,3 +1,11 @@
+# 25/5-18
+## Vad har gått bra?
+Jag hade vissa element som låg där jag ville ha dom men nu ligger dom där dom ska vara.
+## Vad har gått mindre bra?
+Jag har ett problem som inte verkar kunna lösas.
+## Vad ska jag göra nästa gång?
+Jag är klar så jag vet inte.
+
 # 24/5-18
 ## Vad har gått?
 Idag har löst mina problem utom ett. Vilket skall lösas imorgon på lektionen. 
